@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Change this to the name you want shown in the browser tab. -->
+    <title>Your Name | Personal Website</title>
+
+    <!-- Keep style.css in the same folder as this file. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="logo" href="#home">Your Name<span>.</span></a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#interests">Interests</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="home">
+        <!-- Introduction: personalize your name and welcome message. -->
+        <section class="hero">
+            <div class="container hero-content">
+                <div>
+                    <p class="eyebrow">WELCOME TO MY WEBSITE</p>
+                    <h1>Hi, I'm <span>Your Name.</span></h1>
+                    <p class="intro">
+                        A little corner of the internet to share who I am,
+                        what I love, and what I'm working on.
+                    </p>
+                    <a class="button" href="#about">Get to know me</a>
+                </div>
+
+                <!-- Replace YN with your initials, or replace the entire
+                     div with an image: <img class="profile-photo" src="photo.jpg" alt="Portrait of me"> -->
+                <div class="profile-photo" aria-hidden="true">YN</div>
+            </div>
+        </section>
+
+        <!-- About: write a short paragraph about yourself. -->
+        <section class="section" id="about">
+            <div class="container">
+                <h2>About me</h2>
+                <p>
+                    This is where you can tell your story. Write about where
+                    you're from, what you're studying or working on, and the
+                    things that make you, you.
+                </p>
+            </div>
+        </section>
+
+        <!-- Interests: edit these three cards or copy a card to add another. -->
+        <section class="section section-soft" id="interests">
+            <div class="container">
+                <h2>Things I love</h2>
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>My hobbies</h3>
+                        <p>Share your favorite ways to spend your free time.</p>
+                    </article>
+                    <article class="card">
+                        <h3>My projects</h3>
+                        <p>Showcase something you're creating or learning.</p>
+                    </article>
+                    <article class="card">
+                        <h3>My goals</h3>
+                        <p>Write about something you're excited to work toward.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact: replace the example email address with your own. -->
+        <section class="section" id="contact">
+            <div class="container">
+                <h2>Let's connect</h2>
+                <p>Want to say hello? I'd love to hear from you.</p>
+                <a class="button button-outline" href="mailto:hello@example.com">
+                    Email me
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Your Name</p>
+        </div>
+    </footer>
+</body>
+</html>
