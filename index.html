@@ -1,5 +1,51 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Home | My Space</title><link rel="stylesheet" href="style.css"></head>
-<body><a class="skip" href="#main">Skip to content</a><header><div class="nav wrap"><a class="brand" href="index.html">my<span>space.</span></a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></nav></div></header><main id="main" class="wrap"><!-- Edit the introduction and replace the photo placeholder with your own image. -->
-<section class="hero"><div><p class="eyebrow">WELCOME TO MY LITTLE CORNER</p><h1>Hi, I'm <em>Your Name.</em></h1><p class="lead">A space for my interests, ideas, creative projects, and everything I'm learning along the way.</p><div class="actions"><a class="button" href="about.html">Get to know me</a><a class="button outline" href="projects.html">Explore my work</a></div></div><div class="portrait" role="img" aria-label="Placeholder for your portrait"><span>✳</span><small>Your photo here</small></div></section>
-<section><p class="eyebrow">EXPLORE</p><h2>A little bit of everything.</h2><div class="grid"><a class="card" href="about.html"><span class="number">01 / PERSONAL</span><h3>About me</h3><p>My story, interests, and favorite things.</p><span>Read more →</span></a><a class="card" href="projects.html"><span class="number">02 / CREATE</span><h3>My projects</h3><p>Things I've made and ideas I'm working on.</p><span>Explore →</span></a><a class="card" href="journal.html"><span class="number">03 / REFLECT</span><h3>My journal</h3><p>Thoughts, updates, and little moments.</p><span>Read entries →</span></a></div></section><section class="banner"><div><p class="eyebrow">CURRENTLY</p><h2>Learning something new.</h2><p>Replace this with a goal, a favorite quote, or a life update.</p></div><a class="button" href="journal.html">Latest updates</a></section></main><footer><div class="wrap footer"><span>My Space · Made with HTML & CSS</span><a href="#main">Back to top ↑</a></div></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mechanical engineering portfolio of Brooke Polston.">
+  <title>Home | Brooke Polston</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="nav wrap"><a class="brand" href="index.html">brooke<span> polston.</span></a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a></nav></div></header>
+  <main id="main" class="wrap">
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">MECHANICAL ENGINEERING STUDENT</p>
+        <h1>Hi, I'm <em>Brooke.</em></h1>
+        <p class="lead">I’m studying mechanical engineering at Texas State University, with hands-on experience in mechanical design, manufacturing, and early-stage engineering concepts.</p>
+        <div class="actions"><a class="button" href="projects.html">Explore my work</a><a class="button outline" href="about.html">About me</a></div>
+      </div>
+      <div class="hero-work">
+        <img class="hero-model" src="assets/key-rack-cad.webp" alt="CAD model of the functional key rack">
+        <div class="hero-bottom"><img class="" src="assets/key-rack-base.webp" alt="Machined wood key-rack base"><img class="" src="assets/hole-test-prints.webp" alt="Two PLA test cubes from the additive manufacturing lab"></div>
+      </div>
+    </section>
+    <section>
+      <h2>Selected work.</h2>
+      <div class="grid">
+        <a class="card project home-project" href="projects.html#key-rack">
+          <img class="cover" src="assets/key-rack-base.webp" alt="Machined key-rack base" loading="lazy">
+          <p class="eyebrow">TEAM DESIGN · ME 3361</p>
+          <h3>Functional Key Rack</h3><p>A customizable key organizer combining 3D-printed hooks, machined wood, and engraved acrylic.</p><span class="read-link">View project →</span>
+        </a>
+        <a class="card project home-project" href="projects.html#additive-lab">
+          <img class="cover" src="assets/hole-test-prints.webp" alt="Two printed test cubes" loading="lazy">
+          <p class="eyebrow">INDIVIDUAL DESIGN LAB · ME 3361</p>
+          <h3>Additive Hole Diameter Testing Lab</h3><p>An experimental lab investigating how hole diameter and print orientation influence PLA print quality.</p><span class="read-link">View project →</span>
+        </a>
+        <a class="card project home-project" href="projects.html#fac">
+          <div class="experience-art"><span>Internship</span><strong>FAC 2.0</strong><small>Concept development</small></div>
+          <p class="eyebrow">INDUSTRY EXPERIENCE</p>
+          <h3>Future Artillery Complex (FAC 2.0)</h3><p>Early-stage prototyping support and conceptual facility planning.</p><span class="read-link">View experience →</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+  <footer><div class="wrap footer"><span>Brooke Polston · Engineering portfolio</span><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>
